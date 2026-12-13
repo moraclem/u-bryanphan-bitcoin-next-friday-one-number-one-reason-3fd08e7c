@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Bitcoin closes Friday, Dec 18 at $51,240, because crowded shorts "
-    "below $50,000 will cover into thin pre-holiday liquidity."
+    "Bitcoin ends Friday, Dec 18 at $47,340 because leveraged longs "
+    "rebuilt too fast on the bounce and get flushed in thinning liquidity."
 )
 
 
